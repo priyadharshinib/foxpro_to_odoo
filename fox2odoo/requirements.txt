@@ -1,0 +1,6 @@
+streamlit
+pandas
+dbfread
+openpyxl
+fpdf2
+pytest
